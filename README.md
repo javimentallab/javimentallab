@@ -13,8 +13,8 @@ Analyses the raw DNA file from 23andMe, AncestryDNA, MyHeritage and others on yo
 
 | App | What it does |
 |---|---|
-| [PaperCript](https://github.com/javimentallab/PaperCript) | Stores passwords on paper, encrypted: printable QR cards that are worthless without your master password. No network permission. |
-| [MorseLightCrypt](https://github.com/javimentallab/MorseLightCrypt) | Morse code by light and sound: flashlight or beeps out, camera or microphone in, optionally encrypted. No network. |
+| [PaperCript](https://github.com/javimentallab/PaperCript) | Stores passwords on paper, encrypted: printable QR cards that are worthless without your master password. No network permission in the version on GitHub and F-Droid. |
+| [MorseLightCrypt](https://github.com/javimentallab/MorseLightCrypt) | Morse code by light and sound: flashlight or beeps out, camera or microphone in, optionally encrypted. No network in the version on GitHub and F-Droid. |
 | [DeadManShot](https://github.com/javimentallab/DeadManShot) | A dead man's switch: if you stop checking in, or your watch's heart rate drops, it emails the people you chose and acts on your PC over SSH. |
 | [Storyteller Mobile](https://github.com/javimentallab/Storyteller-Mobile) | Narrates EPUBs into audiobooks with a voice service of your choice, plays them with highlighted text, and transcribes and translates documents. |
 
